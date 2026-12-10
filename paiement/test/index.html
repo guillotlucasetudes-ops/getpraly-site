@@ -10,40 +10,42 @@
   <meta name="theme-color" content="#1C3A2F">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css">
+  <script src="/langue.js" data-title-en="Test payment · Praly"></script>
 </head>
 <body class="doc">
   <header class="wrap">
-    <a class="logo" href="/"><span class="logo-mark">P</span>Praly</a>
+    <a class="logo" href="/"><img class="logo-mark" src="/favicon.svg" alt="" width="40" height="40">Praly</a>
   </header>
 
   <main class="wrap">
-    <h1>Paiement</h1>
+    <h1><span class="fr">Paiement</span><span class="en" lang="en">Payment</span></h1>
     <p class="note">Environnement de test (sandbox) de Paddle : aucun paiement réel.</p>
 
     <div id="waiting">
-      <p class="lead">Ouverture du paiement sécurisé…</p>
+      <p class="lead"><span class="fr">Ouverture du paiement sécurisé…</span><span class="en" lang="en">Opening the secure payment…</span></p>
     </div>
     <div id="completed" hidden>
-      <p class="lead">Paiement terminé, merci. Retournez dans Praly : votre achat y apparaît dans quelques secondes.</p>
-      <p class="note">Paddle vous envoie son reçu par e-mail, et Praly la confirmation de la commande.</p>
+      <p class="lead"><span class="fr">Paiement terminé, merci. Retournez dans Praly : votre achat y apparaît dans quelques secondes.</span><span class="en" lang="en">Payment complete, thank you. Go back to Praly: your purchase will appear there in a few seconds.</span></p>
+      <p class="note"><span class="fr">Paddle vous envoie son reçu par e-mail, et Praly la confirmation de la commande.</span><span class="en" lang="en">Paddle emails you its receipt, and Praly the order confirmation.</span></p>
     </div>
     <div id="closed" hidden>
-      <p class="lead">Le paiement a été fermé avant la fin, rien n'a été payé. Retournez dans Praly pour recommencer depuis la Boutique.</p>
+      <p class="lead"><span class="fr">Le paiement a été fermé avant la fin, rien n'a été payé. Retournez dans Praly pour recommencer depuis la Boutique.</span><span class="en" lang="en">The payment was closed before the end, so nothing was paid. Go back to Praly to start again from the Shop.</span></p>
     </div>
     <div id="failed" hidden>
-      <p class="lead">Le paiement n'a pas pu s'ouvrir. Retournez dans Praly et réessayez depuis la Boutique. Si cela continue, écrivez-nous à <a href="mailto:contact@getpraly.fr">contact@getpraly.fr</a>.</p>
+      <p class="lead"><span class="fr">Le paiement n'a pas pu s'ouvrir. Retournez dans Praly et réessayez depuis la Boutique. Si cela continue, écrivez-nous à <a href="mailto:contact@getpraly.fr">contact@getpraly.fr</a>.</span><span class="en" lang="en">The payment could not be opened. Go back to Praly and try again from the Shop. If this keeps happening, write to us at <a href="mailto:contact@getpraly.fr">contact@getpraly.fr</a>.</span></p>
     </div>
     <div id="no-transaction" hidden>
-      <p class="lead">Cette page ouvre les paiements lancés depuis la Boutique de l'application Praly sur Windows, Linux et le web. Choisissez une offre dans l'application : elle vous amène ici.</p>
-      <p>Voir les <a href="/#tarifs">tarifs</a>.</p>
+      <p class="lead"><span class="fr">Cette page ouvre les paiements lancés depuis la Boutique de l'application Praly sur Windows, Linux et le web. Choisissez une offre dans l'application : elle vous amène ici.</span><span class="en" lang="en">This page opens payments started from the Shop of the Praly app on Windows, Linux and the web. Choose an offer in the app and it brings you here.</span></p>
+      <p><span class="fr">Voir les <a href="/#tarifs">tarifs</a>.</span><span class="en" lang="en">See <a href="/en/#pricing">pricing</a>.</span></p>
     </div>
 
-    <p class="note">Le paiement est traité par Paddle (Paddle.com Market Limited), revendeur officiel de Praly, qui encaisse, émet la facture et applique ses <a href="https://www.paddle.com/legal/checkout-buyer-terms">conditions d'achat</a> en plus de nos <a href="/conditions-de-vente/">conditions de vente</a>. Praly ne voit jamais vos coordonnées bancaires.</p>
+    <p class="note"><span class="fr">Le paiement est traité par Paddle (Paddle.com Market Limited), revendeur officiel de Praly, qui encaisse, émet la facture et applique ses <a href="https://www.paddle.com/legal/checkout-buyer-terms">conditions d'achat</a> en plus de nos <a href="/conditions-de-vente/">conditions de vente</a>. Praly ne voit jamais vos coordonnées bancaires.</span><span class="en" lang="en">The payment is handled by Paddle (Paddle.com Market Limited), Praly's official reseller, which collects the payment, issues the invoice and applies its <a href="https://www.paddle.com/legal/checkout-buyer-terms">buyer terms</a> in addition to our <a href="/en/terms-of-sale/">terms of sale</a>. Praly never sees your payment details.</span></p>
   </main>
 
   <footer class="wrap">
     <p>Contact : <a href="mailto:contact@getpraly.fr">contact@getpraly.fr</a></p>
-    <p><a href="/confidentialite/">Politique de confidentialité</a> · <a href="/conditions/">Conditions d'utilisation</a> · <a href="/conditions-de-vente/">Conditions de vente</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/presse/">Presse</a></p>
+    <p class="fr"><a href="/confidentialite/">Politique de confidentialité</a> · <a href="/conditions/">Conditions d'utilisation</a> · <a href="/conditions-de-vente/">Conditions de vente</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/presse/">Presse</a></p>
+    <p class="en" lang="en"><a href="/en/privacy/">Privacy policy</a> · <a href="/en/terms/">Terms of use</a> · <a href="/en/terms-of-sale/">Terms of sale</a> · <a href="/en/legal-notice/">Legal notice</a> · <a href="/en/press/">Press</a></p>
   </footer>
 
   <!-- Jeton côté client de Paddle (Developer tools → Authentication →

@@ -2,7 +2,8 @@
 // /paiement/?_ptxn=<transaction> (le « Default payment link » de Paddle) ;
 // Paddle.js lit lui-même `_ptxn` et ouvre le paiement de cette transaction.
 // La page déclare son environnement et son jeton côté client (public) dans
-// `data-environment` et `data-token` de cette balise <script>.
+// `data-environment` et `data-token` de cette balise <script>. Paddle prend
+// la langue de la page (langue.js).
 (function () {
   var config = document.currentScript.dataset;
   var hasTransaction = new URLSearchParams(location.search).has('_ptxn');
@@ -32,7 +33,7 @@
     var completed = false;
     Paddle.Initialize({
       token: config.token,
-      checkout: { settings: { displayMode: 'overlay', locale: 'fr' } },
+      checkout: { settings: { displayMode: 'overlay', locale: document.documentElement.lang } },
       eventCallback: function (event) {
         if (event.name === 'checkout.completed') {
           completed = true;

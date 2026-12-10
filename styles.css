@@ -31,19 +31,21 @@ body {
   overflow-wrap: break-word;
 }
 a { color: var(--primary); }
-.wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+.wrap { max-width: 720px; margin: 0 auto; padding-inline: 16px; }
 header { padding: 32px 0 0; }
+header.wrap {
+  display: flex; flex-wrap: wrap; align-items: center;
+  justify-content: space-between; gap: 12px;
+}
+/* Lien vers la même page dans l'autre langue. */
+.lang { padding: 10px 0; }
 .logo {
   display: inline-flex; align-items: center; gap: 12px;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.5rem; font-weight: 700; color: var(--primary);
   text-decoration: none;
 }
-.logo-mark {
-  width: 40px; height: 40px; border-radius: 10px;
-  display: grid; place-items: center;
-  background: #1C3A2F; color: #C9A84C;
-}
+.logo-mark { width: 40px; height: 40px; }
 main { padding: 64px 0 48px; }
 h1, h2 { font-family: Georgia, "Times New Roman", serif; color: var(--primary); }
 h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; margin: 0 0 16px; }
@@ -90,4 +92,7 @@ mark.todo { background: #FFE08A; color: #1A1A1A; padding: 0 4px; border-radius: 
 }
 .button.secondary { background: transparent; color: var(--primary); padding: 8px 16px; }
 .open-app { margin-top: 20px; }
-.stores { display: flex; flex-wrap: wrap; gap: 12px; }
+.stores { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+/* Pages à deux langues (rejoindre, paiement) : langue.js pose html[lang]. */
+.en, html[lang="en"] .fr { display: none; }
+html[lang="en"] .en { display: revert; }

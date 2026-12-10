@@ -10,48 +10,50 @@
   <meta name="theme-color" content="#1C3A2F">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css">
+  <script src="/langue.js" data-title-en="Join a household · Praly"></script>
 </head>
 <body class="doc">
   <header class="wrap">
-    <a class="logo" href="/"><span class="logo-mark">P</span>Praly</a>
+    <a class="logo" href="/"><img class="logo-mark" src="/favicon.svg" alt="" width="40" height="40">Praly</a>
   </header>
 
   <main class="wrap">
-    <h1>Rejoindre un foyer</h1>
+    <h1><span class="fr">Rejoindre un foyer</span><span class="en" lang="en">Join a household</span></h1>
 
     <!-- Le code est dans le fragment (#…) : le navigateur ne l'envoie jamais
          au serveur, il ne quitte pas l'appareil. -->
     <div id="with-code" hidden>
-      <p class="lead">On vous invite à rejoindre un foyer dans Praly. Ouvrez l'application, ou saisissez ce code dans Réglages → Foyer → « Rejoindre un autre foyer ».</p>
+      <p class="lead"><span class="fr">On vous invite à rejoindre un foyer dans Praly. Ouvrez l'application, ou saisissez ce code dans Réglages → Foyer → « Rejoindre un autre foyer ».</span><span class="en" lang="en">You've been invited to join a household in Praly. Open the app, or enter this code in Settings → Household → “Join another household”.</span></p>
       <div class="invite-code">
         <code id="code"></code>
-        <button type="button" class="button secondary" id="copy">Copier</button>
+        <button type="button" class="button secondary" id="copy"><span class="fr">Copier</span><span class="en" lang="en">Copy</span></button>
       </div>
       <p class="note" id="copied" role="status"></p>
-      <p><a class="button" id="open">Ouvrir l'app</a></p>
-      <p class="note">L'invitation est valable 7 jours et ne sert qu'une fois.</p>
+      <p><a class="button" id="open"><span class="fr">Ouvrir l'app</span><span class="en" lang="en">Open the app</span></a></p>
+      <p class="note"><span class="fr">L'invitation est valable 7 jours et ne sert qu'une fois.</span><span class="en" lang="en">The invitation is valid for 7 days and can be used only once.</span></p>
     </div>
 
     <div id="without-code">
-      <p class="lead">Ce lien d'invitation est incomplet. Demandez à la personne qui vous l'a envoyé de le renvoyer, ou de vous donner le code à saisir dans l'application.</p>
+      <p class="lead"><span class="fr">Ce lien d'invitation est incomplet. Demandez à la personne qui vous l'a envoyé de le renvoyer, ou de vous donner le code à saisir dans l'application.</span><span class="en" lang="en">This invitation link is incomplete. Ask the person who sent it to send it again, or to give you the code to enter in the app.</span></p>
     </div>
 
-    <h2>Pas encore l'application ?</h2>
-    <p>Installez Praly, puis revenez sur ce lien et touchez « Ouvrir l'app » (ou saisissez le code).</p>
+    <h2><span class="fr">Pas encore l'application ?</span><span class="en" lang="en">Don't have the app yet?</span></h2>
+    <p><span class="fr">Installez Praly, puis revenez sur ce lien et touchez « Ouvrir l'app » (ou saisissez le code).</span><span class="en" lang="en">Install Praly, then come back to this link and tap “Open the app” (or enter the code).</span></p>
     <!-- L'appareil du visiteur passe en premier (script plus bas). L'App
          Store et le Microsoft Store remplaceront TestFlight et le navigateur
          dès que leurs fiches seront publiques. -->
     <div class="stores" id="stores">
-      <a class="button secondary" data-platform="android" href="https://play.google.com/store/apps/details?id=fr.getpraly.app" rel="nofollow">Sur Android (Google Play)</a>
-      <a class="button secondary" data-platform="ios" href="https://testflight.apple.com/join/zfSvyJRT" rel="nofollow">Sur iPhone (TestFlight)</a>
-      <a class="button secondary" data-platform="desktop" href="https://app.getpraly.fr/" rel="nofollow">Sur ordinateur (navigateur)</a>
+      <a class="button secondary" data-platform="android" href="https://play.google.com/store/apps/details?id=fr.getpraly.app" rel="nofollow"><span class="fr">Sur Android (Google Play)</span><span class="en" lang="en">On Android (Google Play)</span></a>
+      <a class="button secondary" data-platform="ios" href="https://testflight.apple.com/join/zfSvyJRT" rel="nofollow"><span class="fr">Sur iPhone (TestFlight)</span><span class="en" lang="en">On iPhone (TestFlight)</span></a>
+      <a class="button secondary" data-platform="desktop" href="https://app.getpraly.fr/" rel="nofollow"><span class="fr">Sur ordinateur (navigateur)</span><span class="en" lang="en">On a computer (browser)</span></a>
     </div>
-    <p class="note" id="ios-note" hidden>Sur iPhone, installez d'abord <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> d'Apple, puis ouvrez le lien ci-dessus.</p>
+    <p class="note" id="ios-note" hidden><span class="fr">Sur iPhone, installez d'abord <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> d'Apple, puis ouvrez le lien ci-dessus.</span><span class="en" lang="en">On iPhone, first install Apple's <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a>, then open the link above.</span></p>
   </main>
 
   <footer class="wrap">
     <p>Contact : <a href="mailto:contact@getpraly.fr">contact@getpraly.fr</a></p>
-    <p><a href="/confidentialite/">Politique de confidentialité</a> · <a href="/conditions/">Conditions d'utilisation</a> · <a href="/conditions-de-vente/">Conditions de vente</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/presse/">Presse</a></p>
+    <p class="fr"><a href="/confidentialite/">Politique de confidentialité</a> · <a href="/conditions/">Conditions d'utilisation</a> · <a href="/conditions-de-vente/">Conditions de vente</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/presse/">Presse</a></p>
+    <p class="en" lang="en"><a href="/en/privacy/">Privacy policy</a> · <a href="/en/terms/">Terms of use</a> · <a href="/en/terms-of-sale/">Terms of sale</a> · <a href="/en/legal-notice/">Legal notice</a> · <a href="/en/press/">Press</a></p>
   </footer>
 
   <script>
@@ -95,14 +97,17 @@
       }
       document.getElementById('copy').addEventListener('click', function () {
         var status = document.getElementById('copied');
+        var english = document.documentElement.lang === 'en';
+        var failed = english ? "Can't copy here: select the code."
+          : 'Copie impossible ici : sélectionnez le code.';
         if (!navigator.clipboard) {
-          status.textContent = 'Copie impossible ici : sélectionnez le code.';
+          status.textContent = failed;
           return;
         }
         navigator.clipboard.writeText(code).then(function () {
-          status.textContent = 'Code copié.';
+          status.textContent = english ? 'Code copied.' : 'Code copié.';
         }, function () {
-          status.textContent = 'Copie impossible ici : sélectionnez le code.';
+          status.textContent = failed;
         });
       });
     })();

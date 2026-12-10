@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://getpraly.fr/</loc></url>
-  <url><loc>https://getpraly.fr/confidentialite/</loc></url>
-  <url><loc>https://getpraly.fr/conditions/</loc></url>
-  <url><loc>https://getpraly.fr/conditions-de-vente/</loc></url>
-  <url><loc>https://getpraly.fr/mentions-legales/</loc></url>
-  <url><loc>https://getpraly.fr/supprimer-mon-compte/</loc></url>
+  <url><loc>https://getpraly.fr/en/</loc></url>
   <url><loc>https://getpraly.fr/tester/</loc></url>
+  <url><loc>https://getpraly.fr/en/test/</loc></url>
   <url><loc>https://getpraly.fr/presse/</loc></url>
+  <url><loc>https://getpraly.fr/en/press/</loc></url>
+  <url><loc>https://getpraly.fr/supprimer-mon-compte/</loc></url>
+  <url><loc>https://getpraly.fr/en/delete-account/</loc></url>
+  <url><loc>https://getpraly.fr/confidentialite/</loc></url>
+  <url><loc>https://getpraly.fr/en/privacy/</loc></url>
+  <url><loc>https://getpraly.fr/conditions/</loc></url>
+  <url><loc>https://getpraly.fr/en/terms/</loc></url>
+  <url><loc>https://getpraly.fr/conditions-de-vente/</loc></url>
+  <url><loc>https://getpraly.fr/en/terms-of-sale/</loc></url>
+  <url><loc>https://getpraly.fr/mentions-legales/</loc></url>
+  <url><loc>https://getpraly.fr/en/legal-notice/</loc></url>
 </urlset>
