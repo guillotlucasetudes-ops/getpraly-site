@@ -39,15 +39,15 @@
 
     <h2><span class="fr">Pas encore l'application ?</span><span class="en" lang="en">Don't have the app yet?</span></h2>
     <p><span class="fr">Installez Praly, puis revenez sur ce lien et touchez « Ouvrir l'app » (ou saisissez le code).</span><span class="en" lang="en">Install Praly, then come back to this link and tap “Open the app” (or enter the code).</span></p>
-    <!-- L'appareil du visiteur passe en premier (script plus bas). L'App
-         Store et le Microsoft Store remplaceront TestFlight et le navigateur
-         dès que leurs fiches seront publiques. -->
+    <!-- L'appareil du visiteur passe en premier (script plus bas) : Android
+         vers Google Play, iPhone vers l'App Store, Windows vers le Microsoft
+         Store, le reste vers l'app web. -->
     <div class="stores" id="stores">
-      <a class="button secondary" data-platform="android" href="https://play.google.com/store/apps/details?id=fr.getpraly.app" rel="nofollow"><span class="fr">Sur Android (Google Play)</span><span class="en" lang="en">On Android (Google Play)</span></a>
-      <a class="button secondary" data-platform="ios" href="https://testflight.apple.com/join/zfSvyJRT" rel="nofollow"><span class="fr">Sur iPhone (TestFlight)</span><span class="en" lang="en">On iPhone (TestFlight)</span></a>
+      <a class="button secondary" data-platform="android" href="https://play.google.com/store/apps/details?id=fr.getpraly.app"><span class="fr">Sur Android (Google Play)</span><span class="en" lang="en">On Android (Google Play)</span></a>
+      <a class="button secondary" data-platform="ios" href="https://apps.apple.com/app/id6829176625"><span class="fr">Sur iPhone (App Store)</span><span class="en" lang="en">On iPhone (App Store)</span></a>
+      <a class="button secondary" data-platform="windows" href="https://apps.microsoft.com/detail/9PPN601VRLBN"><span class="fr">Sur Windows (Microsoft Store)</span><span class="en" lang="en">On Windows (Microsoft Store)</span></a>
       <a class="button secondary" data-platform="desktop" href="https://app.getpraly.fr/" rel="nofollow"><span class="fr">Sur ordinateur (navigateur)</span><span class="en" lang="en">On a computer (browser)</span></a>
     </div>
-    <p class="note" id="ios-note" hidden><span class="fr">Sur iPhone, installez d'abord <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> d'Apple, puis ouvrez le lien ci-dessus.</span><span class="en" lang="en">On iPhone, first install Apple's <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a>, then open the link above.</span></p>
   </main>
 
   <footer class="wrap">
@@ -63,12 +63,12 @@
       var platform = /Android/i.test(ua) ? 'android'
         : (/iPhone|iPad|iPod/i.test(ua) ||
            (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) ? 'ios'
+        : /Windows/i.test(ua) ? 'windows'
         : 'desktop';
       var stores = document.getElementById('stores');
       var mine = stores.querySelector('[data-platform="' + platform + '"]');
       mine.classList.remove('secondary');
       stores.insertBefore(mine, stores.firstChild);
-      if (platform === 'ios') document.getElementById('ios-note').hidden = false;
     })();
 
     // Même règle que l'app (parseInvitationCode) : 12 caractères, tirets et
